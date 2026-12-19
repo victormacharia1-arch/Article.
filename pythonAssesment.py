@@ -37,8 +37,8 @@ def get_words(text):
     return WORD_PATTERN.findall(text.lower())
 
 
-def count_specific_word(text, word):
-    """Count the number of times a specific word appears in the text."""
+def count_specific_word.(text, word):
+
     words = get_words(text)
     target_word = word.lower()
     count = 0
