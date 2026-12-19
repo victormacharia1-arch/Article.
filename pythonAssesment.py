@@ -38,6 +38,7 @@ def get_words(text):
 
 
 def count_specific_word.(text, word):
+    """Count the number of times a specific word appears in text."""
 
     words = get_words(text)
     target_word = word.lower()
